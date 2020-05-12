@@ -1,4 +1,3 @@
-# Week 2
 ## Progressive Enhancement
 ### What is Progressive Enhancement?
 Progressive Enhancement is the act of building a web app starting from the foundational functionalities and progressively building upon this foundation for clients with higher capabilities. This allows users on a low-end device or connection to still use the core functionalities of the web app, while high-end clients can utilise the full spectrum of the web app's services.
