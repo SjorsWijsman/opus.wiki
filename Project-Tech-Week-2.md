@@ -1,4 +1,3 @@
-# Week 2
 ## I. Write, sketch and design
 ### Job Story
 When I am looking for new matches on a dating app, I want to see their favorite auditory or visual art, so I can find people with similar creative interests.
