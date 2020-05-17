@@ -85,7 +85,7 @@ Ok Cupid strays away from the popular braindead swiping apps, trying to create s
 * Liking & Chatting with matches
 </p></details>
 
-Some other interesting dating apps:
+Some other interesting dating app concepts:
 
 <details><summary>
 Niche: Wingman
