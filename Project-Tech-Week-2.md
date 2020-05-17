@@ -5,6 +5,7 @@ When I am looking for new matches on a dating app, I want to see their favourite
 ### Wireframes and -flow
 * _Sketch out the wireframes and the wireflow for this job story._
 * _Don't forget to sketch out the different states (zero states, happy flow, error states etc.)_
+[https://github.com/SjorsWijsman/project-tech/blob/master/documentation/week%202/Wireflow.png](Wireflow)
 
 
 ## II. Static site
