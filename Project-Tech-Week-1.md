@@ -85,6 +85,7 @@ Ok Cupid strays away from the popular braindead swiping apps, trying to create s
 * Liking & Chatting with matches
 </p></details>
 
+Some other interesting dating apps:
 
 <details><summary>
 Niche: Wingman
@@ -94,13 +95,7 @@ Niche: Wingman
 _Image from: https://www.iheartradio.ca/virginradio/calgary/trending/wingman-is-the-dating-app-that-lets-you-set-up-your-friends-1.2552005_
 
 #### Summary:
-_TODO_
-
-#### User Intentions:
-_TODO_
-
-#### Primary Interactions:
-_TODO_
+Wingman is a dating app that makes people create an account for their friends instead of themselves, allowing them to vouch for their friends and find the perfect date for them.
 </p></details>
 
 
@@ -112,13 +107,7 @@ Niche: Curtn
 _Image from: https://techcrunch.com/2020/05/04/sam-altman-backs-video-first-dating-app-curtn/_
 
 #### Summary:
-_TODO_
-
-#### User Intentions:
-_TODO_
-
-#### Primary Interactions:
-_TODO_
+Curtn is a video dating app where people can only communicate through video calls. This eliminates all possibilities of your match secretly being a bot.
 </p></details>
 
 
@@ -130,13 +119,7 @@ Niche: Pickable
 _Image from: http://www.beasty.me/pickable_
 
 #### Summary:
-_TODO_
-
-#### User Intentions:
-_TODO_
-
-#### Primary Interactions:
-_TODO_
+Similar to Bumble, Pickable allows only women to approach the men on the platform.
 </p></details>
 
 ### Styleguide
