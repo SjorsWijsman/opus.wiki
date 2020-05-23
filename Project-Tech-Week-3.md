@@ -34,7 +34,16 @@ I will follow this basic structure and see if I need to modify anything accordin
 
 ### Useful & relevant NPM packages
 #### Multer
-[Multer](https://www.npmjs.com/package/multer) is useful for handling multipart/form-data.
+[Multer](https://www.npmjs.com/package/multer) is useful for handling multipart/form-data (file uploads).
+#### Bodyparser
+[Bodyparser](https://www.npmjs.com/package/body-parser) is middleware for parsing request bodies.
+#### Formidable
+[Formidable](https://www.npmjs.com/package/formidable) is parses form data, including file uploads.
+#### Slick Carousel
+[Slick Carousel](https://www.npmjs.com/package/slick-carousel) is used for creating carousels.
+#### Swing
+[Swing](https://www.npmjs.com/package/swing) recreates the tinder-like swiping interaction.
+
 
 <details><summary>Sources</summary>
 
